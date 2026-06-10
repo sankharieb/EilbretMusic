@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Social sharing image placeholder for Eilbret Music</title>
+  <desc id="desc">Branded placeholder image for social sharing previews.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0f14" />
+      <stop offset="45%" stop-color="#6e2437" />
+      <stop offset="100%" stop-color="#c9a058" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect x="66" y="66" width="1068" height="498" rx="28" fill="none" stroke="#f0d3a4" stroke-opacity="0.35" stroke-width="2" />
+  <text x="90" y="160" fill="#f0d3a4" font-family="Arial, sans-serif" font-size="24" letter-spacing="8">EILBRET MUSIC</text>
+  <text x="90" y="300" fill="#f6efe4" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="700">EILBRET</text>
+  <text x="90" y="365" fill="#f6efe4" font-family="Arial, sans-serif" font-size="34">Assyrian Recording Artist</text>
+  <text x="90" y="460" fill="#d8cab7" font-family="Arial, sans-serif" font-size="28">Portrait placeholder • Replace with approved promo image before launch</text>
+</svg>

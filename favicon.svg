@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Eilbret favicon placeholder</title>
+  <desc id="desc">Monogram placeholder favicon for Eilbret Music.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#150d11" />
+      <stop offset="55%" stop-color="#4f1828" />
+      <stop offset="100%" stop-color="#c9a058" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)" />
+  <circle cx="128" cy="128" r="92" fill="none" stroke="#f6efe4" stroke-opacity="0.25" stroke-width="3" />
+  <text x="50%" y="56%" text-anchor="middle" fill="#f6efe4" font-family="Georgia, 'Times New Roman', serif" font-size="120" font-weight="700">E</text>
+</svg>

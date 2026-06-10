@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">Apple touch icon placeholder for Eilbret Music</title>
+  <desc id="desc">Square icon placeholder with E monogram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1016" />
+      <stop offset="55%" stop-color="#6e2437" />
+      <stop offset="100%" stop-color="#c9a058" />
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="36" fill="url(#bg)" />
+  <text x="50%" y="58%" text-anchor="middle" fill="#f6efe4" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="700">E</text>
+</svg>

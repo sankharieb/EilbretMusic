@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Open Graph image placeholder for Eilbret</title>
+  <desc id="desc">Promotional social sharing image placeholder reading EILBRET - Assyrian Recording Artist.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120b0f" />
+      <stop offset="50%" stop-color="#351520" />
+      <stop offset="100%" stop-color="#9b7338" />
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="18%" r="38%">
+      <stop offset="0%" stop-color="#f6efe4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#f6efe4" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <circle cx="920" cy="210" r="120" fill="#f6efe4" fill-opacity="0.08" />
+  <circle cx="960" cy="250" r="170" fill="none" stroke="#f0d3a4" stroke-opacity="0.18" stroke-width="2" />
+  <text x="90" y="185" fill="#f0d3a4" font-family="Arial, sans-serif" font-size="28" letter-spacing="8">ANCIENT ROOTS. MODERN VOICE. TIMELESS SONGS.</text>
+  <text x="90" y="330" fill="#f6efe4" font-family="Georgia, 'Times New Roman', serif" font-size="110" font-weight="700">EILBRET</text>
+  <text x="90" y="400" fill="#d8cab7" font-family="Arial, sans-serif" font-size="34" letter-spacing="2">Assyrian Recording Artist</text>
+  <text x="90" y="500" fill="#d8cab7" font-family="Arial, sans-serif" font-size="26">
+    Professional portrait placeholder for future social sharing artwork
+  </text>
+</svg>
